@@ -9,5 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
+# Raw GENESIS mission data
+/Genesis Data/
+
 # PyCharm settings
 .idea/
