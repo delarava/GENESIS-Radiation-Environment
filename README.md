@@ -4,7 +4,7 @@ MSc Individual Research Project for  MSc Space Science and Engineering (Space Te
 
 ## Project Overview
 
-This project investigates tAhe radiation environment of ESA's
+This project investigates the radiation environment of ESA's
 GENESIS mission through computational modelling, orbital
 mechanics and radiation environment analysis.
 
