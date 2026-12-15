@@ -65,7 +65,6 @@ def inspect_file(file_path, number_of_lines=30):
 
             print(line.rstrip())
 
-
 # FUNCTION 3: Extract orbital data from an SP3 file
 
 # Using notions *, PL01, and VL01 prefixes identified previous output
